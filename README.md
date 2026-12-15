@@ -33,7 +33,7 @@ On Windows PowerShell, activate with `.venv\Scripts\Activate.ps1`.
 Run from the repository root. Use new output directories to keep existing results intact.
 
 ```bash
-python calculate_log2fc_fdr.py --counts-dir example_counts --output-dir results/tables
+python calculate_log2fc_fdr.py --counts-dir . --output-dir results/tables
 python export_volcano_corel.py --data-dir results/tables --output-dir results/volcano
 ```
 
